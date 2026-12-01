@@ -11,6 +11,6 @@ public:
 static const auto __accel_stdio = []() {
     std::ios_base::sync_with_stdio(false);
     std::cin.tie(nullptr);
-    std::cout << std::unitbuf; // Opzionale, vedi nota sotto
+    std::cout << std::unitbuf; 
     return 0;
 }();
