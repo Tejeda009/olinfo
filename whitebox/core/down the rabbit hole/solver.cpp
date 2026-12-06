@@ -5,6 +5,8 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    
+
     int n, train_size, window;
     double alpha;
     if (!(cin >> n >> train_size >> window >> alpha)) return 0;
